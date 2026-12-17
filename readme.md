@@ -168,6 +168,7 @@ Building a scoreboard for the NBA, NFL and NHL? Compare The Odds API and ParlayA
 - [MCP Registry](https://registry.modelcontextprotocol.io/) - Official Model Context Protocol registry; search it for sports and odds servers.
 - [Odds API MCP Server](https://github.com/odds-api/odds-api/tree/main/mcp-server) - Open-source MCP server for events, bookmaker prices and line movement from Odds API.
 - [odds-api-mcp-server](https://github.com/odds-api-io/odds-api-mcp-server) - MCP server for the Odds-API.io odds feed.
+- [ODDS/MATE](https://www.oddsmate.ai/) - All-in-one AI sports trading agent you text in iMessage: researches games, finds markets, explains prices, gives picks with reasoning, and sends whale, volume and price-move alerts. Free to start.
 - [parlay-api-mcp](https://github.com/JacobiusMakes/parlay-api-mcp) - MCP server for ParlayAPI with live odds, props, arbitrage, and EV tools.
 - [parlayapi-agent-tools](https://github.com/JacobiusMakes/parlayapi-agent-tools) - ParlayAPI odds tools packaged for LangChain, LlamaIndex, and raw OpenAI or Anthropic function calling.
 - [parlayapi-betting-agent-starter](https://github.com/JacobiusMakes/parlayapi-betting-agent-starter) - Python starter for comparing no-vig probabilities across books and testing your own model. The first run checks fictional prices offline. [Create a repository from the template](https://github.com/JacobiusMakes/parlayapi-betting-agent-starter/generate) or open the linked Colab notebook. Choose demo mode for one anonymous sample.
